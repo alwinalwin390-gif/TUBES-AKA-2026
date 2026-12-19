@@ -1,0 +1,66 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f4f7;
+  color: #222;
+}
+
+header {
+  background: #1f3a5f;
+  color: white;
+  padding: 20px 30px;
+}
+header h1 { margin: 0 0 6px; font-size: 24px; }
+header p { margin: 0; font-size: 14px; opacity: 0.85; }
+
+main {
+  max-width: 920px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.kotak {
+  background: white;
+  border: 1px solid #d5d9df;
+  border-radius: 6px;
+  padding: 16px 20px;
+  margin-bottom: 18px;
+}
+.kotak h2 { margin: 0 0 12px; font-size: 18px; }
+
+.baris {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 10px;
+}
+.baris[hidden] { display: none; }
+.baris label { width: 140px; font-weight: bold; font-size: 14px; }
+.baris input[type="text"] { width: 330px; }
+input, select { padding: 6px; font-size: 14px; }
+small { color: #666; }
+
+button {
+  background: #1f3a5f;
+  color: white;
+  border: none;
+  padding: 9px 22px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:disabled { background: #8a97a8; cursor: wait; }
+#status { margin-left: 12px; font-size: 14px; color: #555; }
+
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { border: 1px solid #ccd1d9; padding: 7px 10px; text-align: right; }
+th { background: #e8ecf1; }
+td.kosong, tr.kosong td { text-align: center; color: #777; }
+.err { color: #b3261e; font-weight: bold; }
+
+.catatan { font-size: 13px; color: #555; margin: 10px 0 0; }
+canvas { width: 100%; height: auto; }
+#cekHasil { font-size: 14px; line-height: 1.5; margin: 0; }

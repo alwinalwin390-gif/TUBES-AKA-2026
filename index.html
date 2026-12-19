@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Sort: Iteratif vs Rekursif</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Quick Sort: Iteratif vs Rekursif</h1>
+    <p>Tugas Besar Analisis Kompleksitas Algoritma. Mengurutkan data statistik pemain FIFA berdasarkan rating.</p>
+  </header>
+
+  <main>
+    <section class="kotak">
+      <h2>Pengaturan</h2>
+
+      <div class="baris">
+        <label>Algoritma</label>
+        <select id="algoritma">
+          <option value="keduanya">Bandingkan keduanya</option>
+          <option value="iteratif">Iteratif saja</option>
+          <option value="rekursif">Rekursif saja</option>
+        </select>
+      </div>
+
+      <div class="baris">
+        <label>Ukuran input (n)</label>
+        <input type="text" id="ukuran" value="10, 100, 500, 1000, 2000, 5000, 10000">
+        <small>pisahkan dengan koma</small>
+      </div>
+
+      <div class="baris">
+        <label>Kondisi data</label>
+        <select id="skenario">
+          <option value="acak">Acak</option>
+          <option value="terurut">Sudah terurut (naik)</option>
+          <option value="terbalik">Terurut terbalik (turun)</option>
+          <option value="hampir">Hampir terurut</option>
+          <option value="terbaik">Terbaik (pivot selalu median)</option>
+        </select>
+      </div>
+
+      <div class="baris">
+        <label>Sumber data</label>
+        <input type="file" id="berkas" accept=".csv">
+        <small id="infoData">Belum ada CSV, pakai data rating buatan (40-99).</small>
+      </div>
+
+      <div class="baris" id="barisKolom" hidden>
+        <label>Kolom nilai</label>
+        <select id="kolomNilai"></select>
+      </div>
+
+      <button id="tombolJalan">Jalankan</button>
+      <span id="status"></span>
+    </section>
+
+    <section class="kotak">
+      <h2>Hasil Running Time</h2>
+      <table id="tabel">
+        <thead>
+          <tr>
+            <th>n</th>
+            <th>Rekursif (ms)</th>
+            <th>Iteratif (ms)</th>
+            <th>Rekursif / Iteratif</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="kosong"><td colspan="4">Belum ada data, klik Jalankan.</td></tr>
+        </tbody>
+      </table>
+      <p class="catatan" id="catatan"></p>
+    </section>
+
+    <section class="kotak">
+      <h2>Grafik</h2>
+      <canvas id="grafik" width="860" height="420"></canvas>
+    </section>
+
+    <section class="kotak">
+      <h2>Cek Hasil Urut</h2>
+      <p id="cekHasil">Belum dijalankan.</p>
+    </section>
+  </main>
+
+  <script src="sorting.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
